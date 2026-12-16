@@ -1,0 +1,176 @@
+
+/* CONTACT SECTION */
+.contact-section {
+    background: #111827;
+    color: #ffffff;
+    padding: 60px 0;
+}
+
+.contact-wrapper {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* CONTACT TOP */
+.contact-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #374151;
+    padding-bottom: 20px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #9CA3AF;
+}
+
+.contact-status {
+    color: #10B981;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #10B981;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+/* CONTACT MAIN */
+.contact-main {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 60px;
+    align-items: center;
+    padding: 90px 0;
+}
+
+.contact-heading h2 {
+    font-size: clamp(42px, 7vw, 85px);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -3px;
+}
+
+.contact-heading h2 span {
+    display: block;
+    color: #F59E0B;
+}
+
+.contact-description p {
+    color: #9CA3AF;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+/* EMAIL LINK */
+.contact-email-link {
+    display: block;
+    text-decoration: none;
+    color: #ffffff;
+    background: #1F2937;
+    border: 1px solid #374151;
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s ease;
+}
+
+.contact-email-link:hover {
+    background: #263449;
+    border-color: #F59E0B;
+    transform: translateY(-4px);
+}
+
+.email-label {
+    display: block;
+    color: #9CA3AF;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.email-action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+}
+
+.email-action span {
+    color: #F59E0B;
+    font-size: 24px;
+}
+
+/* CONTACT BOTTOM */
+.contact-bottom {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    border-top: 1px solid #374151;
+    padding-top: 25px;
+}
+
+.contact-bottom span {
+    color: #9CA3AF;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.contact-bottom p {
+    margin-top: 10px;
+}
+
+.contact-bottom a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.contact-bottom a:hover {
+    color: #F59E0B;
+}
+
+.contact-thanks {
+    color: #6B7280;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-align: right;
+}
+
+
+/* CONTACT MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+
+    .contact-main {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 60px 0;
+    }
+
+    .contact-heading h2 {
+        letter-spacing: -2px;
+    }
+
+    .contact-bottom {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .contact-thanks {
+        text-align: left;
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .contact-top {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .contact-bottom {
+        grid-template-columns: 1fr;
+    }
+
+}
